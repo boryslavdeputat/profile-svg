@@ -36,6 +36,16 @@
 
 ---
 
+### 🤖 AI Engineering (open source)
+
+- 🧪 **[llm-evals-lab](https://github.com/boryslavdeputat/llm-evals-lab)** - LLM evaluation lab: golden set evals, variance, cost tracking, guardrails
+- 🤖 **[agent-ci-sandbox](https://github.com/boryslavdeputat/agent-ci-sandbox)** - AI agent in CI/CD with guardrails, approval gate and audit log
+- 🔐 **[ai-platform-security-baseline](https://github.com/boryslavdeputat/ai-platform-security-baseline)** - Security baseline for AI/LLM platforms: threat model and config checker
+- ⚙️ **[infra-automation-toolkit](https://github.com/boryslavdeputat/infra-automation-toolkit)** - Process automation for platform/SRE: health checks, cost cleanup, patch windows
+- 📊 **[llm-observability-kit](https://github.com/boryslavdeputat/llm-observability-kit)** - Observability for LLM services: Grafana, Prometheus alerts, cost signals
+
+---
+
 ### ☁️ Cloud / SRE / Data platform (open source)
 
 - 🏗️ **[aws-data-platform-terraform](https://github.com/boryslavdeputat/aws-data-platform-terraform)** - Aurora · MSK · ElastiCache · OpenSearch (Terraform)

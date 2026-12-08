@@ -36,6 +36,16 @@
 
 ---
 
+### 🤖 AI-інженерія (відкритий код)
+
+- 🧪 **[llm-evals-lab](https://github.com/boryslavdeputat/llm-evals-lab)** - лабораторія оцінки LLM: golden set, розкид відповідей, облік вартості, guardrails
+- 🤖 **[agent-ci-sandbox](https://github.com/boryslavdeputat/agent-ci-sandbox)** - AI-агент у CI/CD із запобіжниками, шлюзом схвалення і журналом аудиту
+- 🔐 **[ai-platform-security-baseline](https://github.com/boryslavdeputat/ai-platform-security-baseline)** - базова лінія безпеки для AI/LLM платформ: модель загроз і перевірка конфігурацій
+- ⚙️ **[infra-automation-toolkit](https://github.com/boryslavdeputat/infra-automation-toolkit)** - автоматизація процесів для platform/SRE: перевірки здоров'я, очищення витрат, вікна патчингу
+- 📊 **[llm-observability-kit](https://github.com/boryslavdeputat/llm-observability-kit)** - спостережуваність для LLM сервісів: Grafana, алерти Prometheus, сигнали вартості
+
+---
+
 ### ☁️ Хмара / SRE / Платформи даних (відкритий код)
 
 - 🏗️ **[aws-data-platform-terraform](https://github.com/boryslavdeputat/aws-data-platform-terraform)** - Aurora · MSK · ElastiCache · OpenSearch (Terraform)
