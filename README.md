@@ -5,6 +5,8 @@
   </picture>
 </a>
 
+**Languages:** [English](README.md) · [Українська](README.uk.md)
+
 ## 👋 Hello World! I'm Boryslav Deputat
 
 💼 **System Engineer** | 🇺🇦 **Ukrainian** | 🇺🇸 **Austin, TX**
